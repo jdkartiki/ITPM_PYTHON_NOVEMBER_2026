@@ -1,0 +1,26 @@
+[
+    {
+        "id": "1",
+        "name": "Laptop",
+        "price": 20000.0,
+        "qty": 2
+    },
+    {
+        "id": "2",
+        "name": "Mouse",
+        "price": 500.0,
+        "qty": 5
+    },
+    {
+        "id": "3",
+        "name": "PenDrive",
+        "price": 500.0,
+        "qty": 50
+    },
+    {
+        "id": "4",
+        "name": "USB Cables",
+        "price": 100.0,
+        "qty": 40
+    }
+]
